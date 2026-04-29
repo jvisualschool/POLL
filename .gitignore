@@ -1,0 +1,5 @@
+AWS.txt
+.DS_Store
+site/sample_data.sql
+site/*.pyc
+site/config.php
